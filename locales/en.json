@@ -1,0 +1,7 @@
+{
+  "fxkit": {
+    "loaded": "fxkit {version} loaded",
+    "callback_timeout": "The server did not respond in time",
+    "cooldown_active": "Please wait {seconds} seconds"
+  }
+}
